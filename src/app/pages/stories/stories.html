@@ -1,0 +1,29 @@
+<h2>Danh sách truyện tranh</h2>
+
+@if (stories.length === 0) {
+<p>Không có truyện nào</p>
+} @else {
+<table border="1">
+  <thead>
+    <tr>
+      <th>STT</th>
+      <th>Tên truyện</th>
+      <th>Tác giả</th>
+      <th>lần xem</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (story of stories; track story.title; let i = $index) {
+    <tr>
+      <td>{{ i + 1 }}</td>
+      <td>{{ story.title }}</td>
+      <td>{{ story.author }}</td>
+      <td>{{ story.views }}</td>
+        @if (story.views > 80000) {
+        <p>🔥 Truyện nổi bật</p>
+        }
+    </tr>
+    }
+  </tbody>
+</table>
+}
