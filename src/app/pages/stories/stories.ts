@@ -1,4 +1,12 @@
+import { HttpClient } from '@angular/common/http';
 import { Component } from '@angular/core';
+
+interface story {
+  id: number;
+  title: string;
+  author: string;
+  views: number;
+}
 
 @Component({
   selector: 'app-stories',
@@ -7,31 +15,32 @@ import { Component } from '@angular/core';
   styleUrl: './stories.css',
 })
 export class Stories {
-  stories = [
-    {
-      title: "One Piece",
-      author: "Oda",
-      views: 100000,
-    },
-    {
-      title: "Naruto",
-      author: "Kishimoto",
-      views: 90000,
-    },
-    {
-      title: "Doraemon",
-      author: "Fujiko F Fujio",
-      views: 70000,
-    },
-    {
-      title: "One Punch Man",
-      author: "Sato",
-      views: 60000,
-    },
-    {
-      title: "Spirited Away",
-      author: "Hayao Miyazaki",
-      views: 50000,
-    },
-  ];
+  stories: story[] = [];
+
+  constructor(private http: HttpClient) {}
+
+  ngOnInit(): void {
+    this.http.get<story[]>('http://localhost:3001/stories').subscribe({
+      next: (data) => {
+        console.log(data);
+        this.stories = data;
+      },
+      error: () => {
+        console.log("error");
+      },
+    });
+  }
+  deleteStory(id: number) {
+    if(!confirm("Bạn có chắc muốn xóa truyện này không?")) return;
+    this.http.delete<story[]>(`http://localhost:3001/stories/${id}`).subscribe({
+      next: (data) => {
+        console.log(data);
+        this.stories = this.stories.filter((story) => story.id !== id);
+        alert("Xóa thành công");
+      },
+      error: () => {
+        console.log("error");
+      },
+    });
+  }
 }

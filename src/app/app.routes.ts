@@ -4,6 +4,8 @@ import { About } from './pages/about/about';
 import { Stories } from './pages/stories/stories';
 import { Contact } from './pages/contact/contact';
 import { Products } from './pages/products/products';
+import { Register } from './pages/register/register';
+import {AddStory} from "./pages/add-story/add-story";
 
 
 export const routes: Routes = [
@@ -14,6 +16,10 @@ export const routes: Routes = [
   {
     path: 'home',
     component: Home,
+  },
+  {
+    path: 'add-story',
+    component: AddStory,
   },
   {
     path: 'about',
@@ -30,5 +36,9 @@ export const routes: Routes = [
   {
     path: 'products',
     component: Products,
+  },
+  {
+    path: 'register',
+    component: Register,
   },
 ];
