@@ -1,22 +1,118 @@
 {
   "stories": [
-      {
-     "id": 1,
-     "title": "The Hobbit",
-     "author": "J. R. R. Tolkien",
-     "views": 10000
+    {
+      "id": 1,
+      "title": "The Hobbit",
+      "author": "J. R. R. Tolkien",
+      "views": 10000
     },
     {
       "id": 2,
-     "title": "The Lord of the Rings",
-     "author": "J. R. R. Tolkien",
-     "views": 10000
+      "title": "The Lord of the Rings",
+      "author": "J. R. R. Tolkien",
+      "views": 10000
     },
     {
       "id": 3,
-     "title": "The Silmarillion",
-     "author": "J. R. R. Tolkien",
-     "views": 90000000
+      "title": "The Silmarillion",
+      "author": "J. R. R. Tolkien",
+      "views": 90000000
+    },
+    {
+      "title": "truyện kiếm hiệp",
+      "author": "kim dung",
+      "views": null,
+      "id": 4
+    },
+    {
+      "title": "truyện Dỏaemon",
+      "author": "tuấn",
+      "views": 1200000,
+      "id": 5
+    },
+    {
+      "title": "DƯs",
+      "author": "ssafdasd",
+      "views": null,
+      "id": 6
+    },
+    {
+      "title": "",
+      "author": "",
+      "views": "",
+      "id": 7
+    },
+    {
+      "title": null,
+      "author": null,
+      "views": null,
+      "id": 8
+    },
+    {
+      "title": "",
+      "author": "",
+      "views": "",
+      "id": 9
+    },
+    {
+      "title": "ácdfvdsvdsvdsvsdvc",
+      "author": "đscdscvdsvdsv",
+      "views": 122334434343,
+      "id": 10
+    },
+    {
+      "title": null,
+      "author": null,
+      "views": null,
+      "id": 11
+    },
+    {
+      "title": null,
+      "author": null,
+      "views": null,
+      "id": 12
+    },
+    {
+      "title": null,
+      "author": null,
+      "views": null,
+      "id": 13
+    },
+    {
+      "title": null,
+      "author": null,
+      "views": null,
+      "id": 14
+    },
+    {
+      "title": null,
+      "author": null,
+      "views": null,
+      "id": 15
+    },
+    {
+      "title": null,
+      "author": null,
+      "views": null,
+      "id": 16
+    },
+    {
+      "title": "ềdagvwSVDSVDS",
+      "author": "SẤCCASC",
+      "views": 122334445,
+      "id": 17
+    },
+    {
+      "title": "ácxsacsacsac",
+      "author": "sacxsacsa",
+      "views": null,
+      "id": 18
+    },
+    {
+      "title": "cdcdscdsc",
+      "author": "ấc",
+      "views": null,
+      "id": 19
     }
   ]
 }
