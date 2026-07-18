@@ -8,7 +8,7 @@
         class="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-red-500 text-sm" />
       @if (title?.invalid && title?.touched) {
       @if (title?.errors?.['required']) {
-      <p class="text-red-500 text-xs mt-1">Vui lòng nhập tên truyện</p>
+      <p class="text-red-500 text-xs mt-1">Vui lòng nhập tên truyện hay</p>
       }
       @if (title?.errors?.['minlength']) {
       <p class="text-red-500 text-xs mt-1">Tên truyện phải ít nhất 3 ký tự</p>
